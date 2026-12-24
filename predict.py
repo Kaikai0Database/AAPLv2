@@ -1,7 +1,7 @@
 """
 predict.py
 ----------
-Main entry point for AAP (Anti-Antimicrobial Peptide) prediction.
+Main entry point for AAP (Anti-Angiogenic Peptide) prediction.
 
 Supports both FASTA and CSV input formats.
 - FASTA: You will be prompted to specify whether sequences are positive (1) or negative (0).
@@ -133,7 +133,7 @@ SUPPORTED_MODELS = [
 
 def parseArgs():
     parser = argparse.ArgumentParser(
-        description="AAP Predictor -- Anti-Antimicrobial Peptide prediction using ESM2 + CNN1D+Linear",
+        description="AAP Predictor -- Anti-Angiogenic Peptide prediction using ESM2 + CNN1D+Linear",
         formatter_class=argparse.RawTextHelpFormatter,
     )
     parser.add_argument(
