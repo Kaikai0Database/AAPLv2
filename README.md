@@ -1,8 +1,8 @@
 # AAP Predictor
 
-> **Anti-Antimicrobial Peptide (AAP) prediction** using ESM2 protein language model + CNN1D+Linear classifier.
+> **Anti-Angiogenic Peptide (AAP) prediction** using ESM2 protein language model + CNN1D+Linear classifier.
 
-This repository provides **inference-only** scripts to predict whether a given peptide sequence is an Anti-Antimicrobial Peptide (AAP / non-AAP) using our pre-trained models.
+This repository provides **inference-only** scripts to predict whether a given peptide sequence is an Anti-Angiogenic Peptide (AAP / non-AAP) using our pre-trained models.
 
 ---
 
